@@ -1,0 +1,9 @@
+Stationary
+ball point
+book
+eraser
+notebook
+pencil
+pointer
+scale
+sharpener
